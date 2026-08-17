@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🌧️ Ammu & Govi - Cozy Rainy Room</title>
+    <meta name="description" content="A cozy 3D interactive rainy room with Ammu and Govi, virtual joystick movement, and interactive elements.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="scene"></canvas>
+
+    <!-- Interactive Action Prompt -->
+    <div id="actionContainer" class="action-container">
+        <button id="actionBtn" class="action-btn"></button>
+    </div>
+
+    <!-- Virtual Joystick for Touch / Mouse Navigation -->
+    <div id="joystickZone" class="joystick-zone">
+        <div id="joystickBase" class="joystick-base">
+            <div id="joystickKnob" class="joystick-knob"></div>
+        </div>
+    </div>
+
+    <div class="instructions" id="instructions">
+        <p>❤️ Ammu & Govi's Cozy Rainy Room</p>
+        <p>🕹️ Use the Joystick or WASD to move</p>
+        <p>🔄 Drag screen to look around • Tap things to interact</p>
+    </div>
+
+    <div class="vignette"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
